@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header>
+    <h2>Student Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <main>
+    <section>
+      <h3>🔍 Search Teacher</h3>
+      <input id="searchInput" placeholder="Enter name or subject">
+      <button onclick="searchTeacher()">Search</button>
+      <ul id="teacherList"></ul>
+    </section>
+
+    <section>
+      <h3>📅 Book Appointment</h3>
+      <input id="teacherId" placeholder="Teacher ID (from search)" />
+      <input id="appointmentTime" type="datetime-local" />
+      <button onclick="bookAppointment()">Book</button>
+    </section>
+
+    <section>
+      <h3>💬 Send Message</h3>
+      <input id="msgTeacherId" placeholder="Teacher ID" />
+      <textarea id="messageContent" placeholder="Message"></textarea>
+      <button onclick="sendMessage()">Send</button>
+    </section>
+
+    <section>
+      <h3>📖 My Appointments</h3>
+      <ul id="myAppointments"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="./js/student.js"></script>
+</body>
+</html>

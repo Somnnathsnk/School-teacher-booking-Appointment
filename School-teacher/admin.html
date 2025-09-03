@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header>
+    <h2>Admin Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <main>
+    <section>
+      <h3>👨‍🏫 Add Teacher</h3>
+      <input id="tName" placeholder="Teacher Name">
+      <input id="tSubject" placeholder="Subject">
+      <input id="tDept" placeholder="Department">
+      <button onclick="addTeacher()">Add Teacher</button>
+    </section>
+
+    <section>
+      <h3>📋 Manage Teachers</h3>
+      <ul id="teacherList"></ul>
+    </section>
+
+    <section>
+      <h3>✅ Approve Students</h3>
+      <ul id="studentList"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="./js/admin.js"></script>
+</body>
+</html>

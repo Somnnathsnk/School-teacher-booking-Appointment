@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header>
+    <h2>Teacher Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <main>
+    <section>
+      <h3>📅 Appointment Requests</h3>
+      <ul id="appointmentList"></ul>
+    </section>
+
+    <section>
+      <h3>💬 Messages</h3>
+      <ul id="messageList"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="./js/teacher.js"></script>
+</body>
+</html>
